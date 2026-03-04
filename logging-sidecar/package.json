@@ -1,0 +1,12 @@
+{
+  "name": "logging-sidecar",
+  "version": "1.0.0",
+  "private": true,
+  "main": "sidecar.js",
+  "scripts": {
+    "start": "node sidecar.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
